@@ -25,7 +25,7 @@ log = logging.getLogger("cloudbyte_report")
 def build_parser():
     """Build the command-line parser for the Ops Reporter."""
     parser = argparse.ArgumentParser(
-        description="Summarise CloudByte activity from the command line.",
+        description="Summarise a day of CloudByte's access log for the operations team.",
     )
     parser.add_argument(
         "log", nargs="?", default="cloudbyte_access_s7.log",
